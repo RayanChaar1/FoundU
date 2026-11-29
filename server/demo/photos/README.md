@@ -5,7 +5,7 @@ lists the missing names at the end.  Any accepted extension works (`.jpg`, `.png
 
 | File name | Post | What to photograph |
 | --- | --- | --- |
-| `earbuds.jpg` | Wireless earbuds in a silver case (found, library) | An earbuds case on a desk |
+| `earbuds.jpg` | Not used since the live demonstration switched to the MacBook | An earbuds case on a desk |
 | `idcard.jpg` | LAU student ID card (found, sensitive) | A card the size of an ID with the name, photo and number covered |
 | `wallet.jpg` | Black leather wallet (drop-off desk) | A black wallet, closed |
 | `charger.jpg` | Phone charger with a USB-C cable (drop-off desk) | A black phone charger with its cable |
@@ -14,7 +14,7 @@ lists the missing names at the end.  Any accepted extension works (`.jpg`, `.png
 | `keys.jpg` | Car key with a silver race-car keychain (lost, Byblos) | A car key on a keychain |
 | `backpack.jpg` | Black backpack (drop-off desk, Byblos) | A black backpack, closed |
 | `notebook.jpg` | University notebook, grey cover (found) | A spiral notebook, closed |
-| `laptop.jpg` | QR tag: Silver MacBook Air | A closed silver laptop |
+| `laptop.jpg` | Silver MacBook with two stickers (found, library; the live demonstration) and Sara's QR tag | A closed silver laptop with two stickers on the lid |
 
 Rules for every photo:
 

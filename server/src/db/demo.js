@@ -83,11 +83,12 @@ const daysAgo = (n, hour = 10, minute = 0) => {
     ['posts', 'returned_at'], ['posts', 'closed_at'], ['posts', 'updated_at']];
   for (const [table, col] of shifts) await query(`UPDATE ${table} SET ${col} = ${col} - interval '5 days' WHERE ${col} >= $1`, [t0]);
 
-  // 2. The live demonstration: Omar found earbuds; Sara will post her lost earbuds during the presentation (FR-5)
-  const earbuds = await found(omar, { title: 'Wireless earbuds in a silver case', categoryId: await cat('Electronics'),
-    locationId: await at('Riyad Nassar Library', 'Beirut'), description: 'Found on a desk on the second floor of the library, near the windows.',
-    eventDatetime: daysAgo(0, 9, 30), whereabouts: 'FINDER', verificationQuestion: 'What initials are engraved on the case?', verificationAnswer: 'SK' }, photo('earbuds'));
-  await backdate(earbuds, daysAgo(0, 9, 30));
+  // 2. The live demonstration: Omar found a MacBook; Sara will post her lost MacBook during the presentation (FR-5)
+  const macbook = await found(omar, { title: 'Silver MacBook with two stickers', categoryId: await cat('Laptop'),
+    locationId: await at('Riyad Nassar Library', 'Beirut'), description: 'Found closed on a desk on the second floor of the library, near the windows.',
+    eventDatetime: daysAgo(0, 9, 30), whereabouts: 'FINDER', verificationQuestion: 'What does the lower sticker on the lid say?',
+    verificationAnswer: 'Proud to be an LAUer' }, photo('laptop'));
+  await backdate(macbook, daysAgo(0, 9, 30));
 
   // 3. A sensitive item: its photo is blurred for everyone but the poster, staff and the approved claimant (FR-17)
   const card = await found(omar, { title: 'LAU student ID card', categoryId: await cat('ID card'), locationId: await at('Cafeteria', 'Beirut'),
