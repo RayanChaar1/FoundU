@@ -18,3 +18,5 @@
 .n-time { color: var(--muted); font-size: 0.78rem; }
 .dot { width: 8px; height: 8px; border-radius: 999px; background: var(--blue); margin-top: 0.4rem; flex: none; }
 .n-link { background: none; border: 0; padding: 0; color: var(--blue); font: inherit; font-size: 0.85rem; cursor: pointer; text-decoration: underline; }
+/* phones: the bell is not at the right edge, so the panel spans the screen like the mobile menu (NFR-8.2) */
+@media (max-width: 560px) { .bell-panel { position: fixed; top: 58px; left: 0.75rem; right: 0.75rem; width: auto; } }

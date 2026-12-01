@@ -175,6 +175,7 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--b
 
 /* ---------- detail ---------- */
 .detail { display: grid; grid-template-columns: 1.25fr 1fr; gap: 1.5rem; align-items: start; }
+.detail > * { min-width: 0; } /* a long match title or word never widens the column past a phone screen (NFR-8.2) */
 .gallery .main { aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; background: #e9eef7; display: grid; place-items: center; }
 .gallery .main img { width: 100%; height: 100%; object-fit: contain; background: #0b1426; }
 .gallery .thumbs { display: flex; gap: 0.5rem; margin-top: 0.6rem; }
@@ -272,7 +273,7 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--b
 
 /* ---------- Smart Match ---------- */
 .match-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
-.match-list li { display: flex; align-items: center; gap: 0.75rem; padding: 0.55rem 0.7rem; border: 1px solid var(--line); border-radius: 12px; }
+.match-list li { min-width: 0; display: flex; align-items: center; gap: 0.75rem; padding: 0.55rem 0.7rem; border: 1px solid var(--line); border-radius: 12px; }
 .match-thumb { flex: none; width: 48px; height: 48px; border-radius: 10px; overflow: hidden; background: #eef1f6; display: grid; place-items: center; text-decoration: none; }
 .match-thumb img { width: 100%; height: 100%; object-fit: cover; }
 .match-body { flex: 1; min-width: 0; }
